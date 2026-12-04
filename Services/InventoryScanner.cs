@@ -1770,7 +1770,8 @@ namespace CriticalCommonLib.Services
             InventoryType[] requiredContainers =
             {
                 InventoryType.RetainerPage1, InventoryType.RetainerPage2, InventoryType.RetainerPage3,
-                InventoryType.RetainerPage4, InventoryType.RetainerPage5,
+                InventoryType.RetainerPage4, InventoryType.RetainerPage5, InventoryType.RetainerPage6,
+                InventoryType.RetainerPage7,
                 InventoryType.RetainerEquippedItems, InventoryType.RetainerGil,
                 InventoryType.RetainerCrystals, InventoryType.RetainerMarket
             };
